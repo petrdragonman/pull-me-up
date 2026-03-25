@@ -1,0 +1,5 @@
+{
+  "name": "Pull-Up Challenge Tracker",
+  "description": "Track your daily pull-ups and stay motivated with time-bound challenges. Mobile-first, local-only tracker.",
+  "requestFramePermissions": []
+}
